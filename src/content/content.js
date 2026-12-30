@@ -25,9 +25,9 @@ export const nav = [
 export const hero = {
   eyebrow: "I'm a Software Engineer",
   hello: 'Oi, eu sou o',
-  title: 'Construo software e automações com IA.',
+  title: 'Construo software e automações.',
   subtitle:
-    'Crio produtos de ponta a ponta com Node.js, React e TypeScript, do código ao deploy, e coloco agentes de IA para resolver o trabalho repetitivo do time, sempre com revisão humana.',
+    'Sou desenvolvedor full stack e trabalho com Node.js, React e TypeScript. Gosto de pegar aquele processo que toma o dia do time e transformar em algo que roda sozinho. Uso inteligência artificial onde ela realmente ajuda, não onde só enfeita.',
   photo: '/cayo-hero.png',
   photoAlt: 'Foto de Cayo Durães',
   tech: [
@@ -42,7 +42,7 @@ export const hero = {
   code: [
     ['role', '"Software Engineer"'],
     ['stack', '["Node.js", "React", "TS"]'],
-    ['foco', '"agentes de IA"'],
+    ['foco', '"inteligência artificial"'],
     ['base', '"Belo Horizonte"'],
   ],
 };
@@ -51,8 +51,8 @@ export const hero = {
 export const about = {
   title: 'Transformo processo manual em software que roda sozinho.',
   paragraphs: [
-    'Sou formado em Engenharia de Software. Minha trajetória foi do ERP ao produto: comecei implantando sistemas e documentos fiscais, passei por integrações entre plataformas e hoje construo aplicações inteiras, da tela ao servidor.',
-    'No Grupo Fênix criei uma plataforma de agentes de IA que assume demandas do time: o que levava horas hoje sai em minutos, com uma pessoa aprovando o que importa.',
+    'Sou formado em Engenharia de Software e comecei a carreira implantando ERP, no meio de nota fiscal e regra de negócio. Foi ali que peguei gosto por fazer um sistema conversar com o outro. De lá pra cá, passei a desenvolver as aplicações inteiras, do começo ao fim.',
+    'Hoje desenvolvo uma plataforma que funciona como um time de desenvolvimento: recebe as demandas, executa e entrega. O que antes levava horas sai em minutos, e uma pessoa revisa tudo antes de ir para o ar.',
   ],
   stats: [
     { value: '3+', label: 'anos de experiência', icon: 'calendar' },
