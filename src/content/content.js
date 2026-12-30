@@ -1,179 +1,220 @@
 // ─────────────────────────────────────────────────────────────────────────────
 //  CONTEÚDO DO SITE: FONTE ÚNICA DE VERDADE
-//  Mudou de empresa, foco, projeto ou contato? Edita AQUI. O site inteiro
-//  atualiza sozinho, sem precisar mexer em nenhum componente.
+//  Mudou de empresa, projeto ou contato? Edita AQUI. Os componentes só leem
+//  daqui. Mantenha alinhado com o currículo e o LinkedIn.
 // ─────────────────────────────────────────────────────────────────────────────
 
-// ── Perfil / topo / contato ──────────────────────────────────────────────────
 export const profile = {
   name: 'Cayo Durães',
-  handle: 'cayoduraes.github.io',
-  role: 'Full-Stack Developer',
-  location: 'Belo Horizonte, Brasil',
-  status: 'available', // 'available' | 'busy' | 'closed'
-  statusLabel: 'Disponível para oportunidades',
+  firstName: 'Cayo',
+  role: 'Software Engineer',
+  location: 'Belo Horizonte, MG',
   email: 'cayoduraes@gmail.com',
   linkedin: 'https://www.linkedin.com/in/cayo-duraes/',
+  github: 'https://github.com/CayoDuraes',
 };
 
-// ── Menu de navegação ────────────────────────────────────────────────────────
 export const nav = [
-  { label: 'Início', href: '#inicio' },
   { label: 'Projetos', href: '#projetos' },
   { label: 'Experiência', href: '#experiencia' },
-  { label: 'Sobre', href: '#sobre' },
   { label: 'Contato', href: '#contato' },
 ];
 
-// ── Hero ─────────────────────────────────────────────────────────────────────
-// O `titleAccent` é a parte destacada (azul) no fim do título.
+// ── Topo ─────────────────────────────────────────────────────────────────────
+// Ícones: nomes da pasta do Devicon (cdn.jsdelivr.net/gh/devicons/devicon).
 export const hero = {
-  eyebrow: 'Full-Stack Developer',
-  title: 'Construo o produto inteiro, do código',
-  titleAccent: 'ao deploy.',
+  eyebrow: "I'm a Software Engineer",
+  hello: 'Oi, eu sou o',
+  title: 'Construo software e automações com IA.',
   subtitle:
-    'Sou o Cayo, desenvolvedor full-stack formado em Engenharia de Software, de Belo Horizonte. Cuido do produto de ponta a ponta: a interface, a API, o banco e o deploy no servidor. E quando algo vira repetição, eu resolvo com automação.',
-  photo: '/cayo.jpg',
+    'Crio produtos de ponta a ponta com Node.js, React e TypeScript, do código ao deploy, e coloco agentes de IA para resolver o trabalho repetitivo do time, sempre com revisão humana.',
+  photo: '/cayo-hero.png',
   photoAlt: 'Foto de Cayo Durães',
-  ctaPrimary: { label: 'Ver projetos', href: '#projetos' },
-  ctaSecondary: { label: 'Falar comigo', href: '#contato' },
-  techRow: [
-    'React',
-    'TypeScript',
-    'Node.js',
-    'Fastify',
-    'PostgreSQL',
-    'Docker',
-    'Nginx',
-    'Cloudflare',
+  tech: [
+    { name: 'TypeScript', icon: 'typescript/typescript-original' },
+    { name: 'JavaScript', icon: 'javascript/javascript-original' },
+    { name: 'React', icon: 'react/react-original' },
+    { name: 'Node.js', icon: 'nodejs/nodejs-original' },
+    { name: 'PostgreSQL', icon: 'postgresql/postgresql-original' },
+    { name: 'Docker', icon: 'docker/docker-original' },
+    { name: 'Git', icon: 'git/git-original' },
+  ],
+  code: [
+    ['role', '"Software Engineer"'],
+    ['stack', '["Node.js", "React", "TS"]'],
+    ['foco', '"agentes de IA"'],
+    ['base', '"Belo Horizonte"'],
   ],
 };
 
-// ── Barra de números ─────────────────────────────────────────────────────────
-export const stats = [
-  { value: '+500', label: 'afiliados usando minhas ferramentas' },
-  { value: '3', label: 'projetos rodando em produção' },
-  { value: '3+', label: 'anos de experiência' },
-  { value: '∞', label: 'processos manuais automatizados', icon: 'infra' },
+// ── Sobre + números ──────────────────────────────────────────────────────────
+export const about = {
+  title: 'Transformo processo manual em software que roda sozinho.',
+  paragraphs: [
+    'Sou formado em Engenharia de Software. Minha trajetória foi do ERP ao produto: comecei implantando sistemas e documentos fiscais, passei por integrações entre plataformas e hoje construo aplicações inteiras, da tela ao servidor.',
+    'No Grupo Fênix criei uma plataforma de agentes de IA que assume demandas do time: o que levava horas hoje sai em minutos, com uma pessoa aprovando o que importa.',
+  ],
+  stats: [
+    { value: '3+', label: 'anos de experiência', icon: 'calendar' },
+    { value: '500+', label: 'afiliados usando minhas ferramentas', icon: 'users' },
+    { value: '50+', label: 'fluxos de integração criados', icon: 'flow' },
+    { value: '4', label: 'projetos rodando em produção', icon: 'bolt' },
+  ],
+};
+
+// ── Competências ─────────────────────────────────────────────────────────────
+// Só ferramentas que o Cayo já usou de verdade (sem nível/porcentagem).
+// devicon: caminho no CDN do Devicon. Sem devicon → ícone próprio de iconMap (icon).
+// invert: logos pretos que somem no fundo escuro.
+export const skills = [
+  { name: 'TypeScript', devicon: 'typescript/typescript-original' },
+  { name: 'JavaScript', devicon: 'javascript/javascript-original' },
+  { name: 'Python', devicon: 'python/python-original' },
+  { name: 'React', devicon: 'react/react-original' },
+  { name: 'Next.js', devicon: 'nextjs/nextjs-original', invert: true },
+  { name: 'Vite', devicon: 'vitejs/vitejs-original' },
+  { name: 'Tailwind CSS', devicon: 'tailwindcss/tailwindcss-original' },
+  { name: 'Node.js', devicon: 'nodejs/nodejs-original' },
+  { name: 'NestJS', devicon: 'nestjs/nestjs-original' },
+  { name: 'Fastify', devicon: 'fastify/fastify-original', invert: true },
+  { name: 'FastAPI', devicon: 'fastapi/fastapi-original' },
+  { name: 'Prisma ORM', devicon: 'prisma/prisma-original', invert: true },
+  { name: 'PostgreSQL', devicon: 'postgresql/postgresql-original' },
+  { name: 'SQL Server', devicon: 'microsoftsqlserver/microsoftsqlserver-original' },
+  { name: 'SQLite', devicon: 'sqlite/sqlite-original' },
+  { name: 'Docker', devicon: 'docker/docker-original' },
+  { name: 'Nginx', devicon: 'nginx/nginx-original' },
+  { name: 'Linux (VPS)', devicon: 'linux/linux-original' },
+  { name: 'Git', devicon: 'git/git-original' },
+  { name: 'GitHub Actions', devicon: 'githubactions/githubactions-original' },
+  { name: 'Vercel', devicon: 'vercel/vercel-original', invert: true },
+  { name: 'Cloudflare', devicon: 'cloudflare/cloudflare-original' },
+  { name: 'n8n', devicon: 'n8n/n8n-original' },
+  { name: 'Make', icon: 'flow' },
+  { name: 'Power Automate', icon: 'flow' },
+  { name: 'Puppeteer', devicon: 'puppeteer/puppeteer-original' },
+  { name: 'Postman', devicon: 'postman/postman-original' },
+  { name: 'APIs OpenAI e Anthropic', icon: 'spark' },
+  { name: 'Claude Code e MCP', icon: 'spark' },
+  { name: 'Agentes de IA', icon: 'spark' },
 ];
 
-// ── Projetos em destaque ─────────────────────────────────────────────────────
-// problema / resultado / tech = as 3 colunas de cada card.
+// ── Projetos ─────────────────────────────────────────────────────────────────
+// image: arquivo em /public/work. Sem image → miniatura gerada no próprio card.
 export const projects = [
   {
-    n: '01',
-    title: 'Fênix Produtos',
-    tagline: 'Plataforma interna full-stack, do zero ao servidor próprio.',
+    title: 'Plataforma de Agentes de IA',
+    tagline: 'Demandas de horas entregues em minutos',
+    image: '/work/agentes-ia.jpg',
     description:
-      'Sistema que centraliza a gestão dos produtos do Grupo Fênix, antes espalhada em planilhas, WhatsApp e ClickUp. Pipeline por fases, checklist, calendário de entregas e geração de relatórios.',
-    problema:
-      'Gestão de produtos fragmentada, sem visão única do que estava em cada etapa.',
-    resultado:
-      'Plataforma no ar que centraliza o pipeline inteiro. Eu construí front, back e banco, e coloquei tudo pra rodar no nosso servidor.',
-    tech: ['React', 'Vite', 'Fastify', 'Prisma', 'PostgreSQL', 'Nginx', 'PM2'],
+      'Agentes de IA recebem as demandas do time, executam e entregam com revisão humana: manuais versionados, travas de segurança, aprendizado supervisionado e custo de IA por execução.',
+    result: 'Tempo médio por demanda caiu de 3h17 para 3 minutos, com 100% das entregas aprovadas de primeira.',
+    tech: ['Node.js', 'TypeScript', 'PostgreSQL', 'LLMs', 'Claude Code'],
     badge: 'em produção',
   },
   {
-    n: '02',
-    title: 'Fênix Links',
-    tagline: 'Ferramenta que +500 afiliados usam sozinhos, todo dia.',
+    title: 'Portal de Links para Afiliados',
+    tagline: '20+ produtos, 500+ afiliados ativos',
+    image: '/work/portal-afiliados.jpg',
     description:
-      'O afiliado escolhe o produto, cola o próprio ID e recebe todos os links de checkout e VSL prontos pra copiar. Acabou a montagem manual de link rastreável e o erro de digitação que fazia comissão sumir.',
-    problema:
-      'Cada afiliado montava links rastreáveis na mão, propenso a erro e sem escalar.',
-    resultado:
-      'Autoatendimento adotado por +500 afiliados ativos, sem treinamento. Sumiu o gargalo do time interno.',
-    tech: ['React', 'Vite', 'Supabase'],
+      'Reúne os links de afiliado de três plataformas de venda em um só lugar. O afiliado encontra sozinho o link certo, sem precisar pedir ao time.',
+    result: 'Autoatendimento usado por mais de 500 afiliados ativos.',
+    tech: ['Node.js', 'JavaScript', 'Nginx', 'Linux'],
     badge: 'em produção',
   },
   {
-    n: '03',
-    title: 'Automação · Casa de Saúde Santa Rita',
-    tagline: 'Seis fluxos que cuidam do relacionamento sem ninguém tocar.',
+    title: 'Campanhas de Votação por SMS',
+    tagline: '20 a 30 mil disparos por campanha',
+    image: '/work/sms-votacao-v2.jpg',
     description:
-      'Sistema de automação que liga os dados do hospital (Power BI e planilhas) a comunicações segmentadas no RD Station. Captação diária, 12 réguas no momento certo da jornada e reengajamento de médicos parados.',
-    problema:
-      'Base desatualizada, disparos manuais e receita silenciosa sumindo com médico ocioso.',
-    resultado:
-      'Seis fluxos 100% autônomos, base sincronizada todo dia e reativação automática de médicos inativos há 20+ dias.',
-    tech: ['Make', 'Power BI', 'Power Automate', 'RD Station', 'Webhooks'],
+      'Integração com operadoras de SMS dos EUA: clientes votam no visual de novos produtos e recebem um link de desconto ao final.',
+    result: 'Campanhas de 20 a 30 mil contatos montadas e disparadas em lote.',
+    tech: ['Node.js', 'Fastify', 'PostgreSQL', 'Webhooks'],
+    badge: 'em produção',
+  },
+  {
+    title: 'Monitor de Compliance em Tempo Real',
+    tagline: 'Alertas automáticos no Telegram',
+    image: '/work/monitor-compliance.jpg',
+    description:
+      'Puppeteer orquestrado pelo n8n acompanha os avisos de compliance de uma plataforma de links de checkout.',
+    result: 'Cada alerta chega pronto: o que corrigir e há quanto tempo o aviso está aberto.',
+    tech: ['n8n', 'Puppeteer', 'Node.js', 'Telegram Bot API'],
+    badge: 'em produção',
+  },
+  {
+    title: 'Automação de Relacionamento Hospitalar',
+    tagline: 'Seis fluxos que rodam sem ninguém tocar',
+    thumb: { kicker: 'freela', big: '6 fluxos', small: 'autônomos, todo dia' },
+    description:
+      'Para a Casa de Saúde Santa Rita: liga os dados do hospital a comunicações segmentadas no RD Station, com 12 réguas no momento certo da jornada.',
+    result: 'Base sincronizada todo dia e reativação automática de médicos inativos há 20+ dias.',
+    tech: ['Make', 'Power Automate', 'RD Station', 'Webhooks'],
     badge: 'freela · 2025',
   },
   {
-    n: '04',
-    title: 'Onfly · Integrações & Automações',
-    tagline: 'Mais de 50 fluxos de integração entre sistemas.',
+    title: 'Integrações Corporativas',
+    tagline: 'Mais de 50 fluxos entre sistemas',
+    thumb: { kicker: 'Onfly', big: '50+ fluxos', small: 'ERPs, bancos e cartões' },
     description:
-      'Criei e dei sustentação a mais de 50 fluxos no n8n conectando a Onfly a ERPs, bancos e plataformas de pagamento, com automação de conciliação financeira e prestação de contas de mobilidade corporativa.',
-    problema:
-      'Dezenas de integrações financeiras e de dados feitas ou monitoradas na mão entre a Onfly e sistemas externos.',
-    resultado:
-      'Mais de 50 fluxos em produção integrando SAP, TOTVS, Senior, cartões corporativos e bancos, com conciliação automática e incidentes N2/N3 resolvidos.',
-    tech: ['n8n', 'Node.js', 'JavaScript', 'REST APIs', 'Webhooks'],
-    badge: 'Onfly · 2025',
-  },
-  {
-    n: '05',
-    title: 'Sisloc · Ferramentas internas',
-    tagline: 'Sites de apoio e documentos que padronizaram o setor.',
-    description:
-      'Construí ferramentas internas pra facilitar o dia a dia do time: um checklist web pra validar servidores reinstalados e uma base de conhecimento do setor. Também criei os layouts de documentos fiscais e de propostas comerciais em Jasper Reports para o produto Força de Vendas.',
-    problema:
-      'Verificações e documentos feitos de memória, sem padrão e fáceis de errar.',
-    resultado:
-      'Processos padronizados e materiais reutilizáveis que deixaram a operação mais rápida e confiável, além de treinar o time nas ferramentas.',
-    tech: ['Jasper Reports', 'HTML', 'CSS', 'JavaScript'],
-    badge: 'Sisloc',
+      'Fluxos no n8n conectando a Onfly a ERPs (SAP, TOTVS, Senior, Sankhya, Omie), bancos e cartões corporativos.',
+    result: 'Conciliação financeira e prestação de contas automáticas, com incidentes N2/N3 resolvidos dentro do SLA.',
+    tech: ['n8n', 'JavaScript', 'APIs REST', 'Webhooks', 'SQL'],
+    badge: 'Onfly · 2025-2026',
   },
 ];
 
-// ── Experiência ──────────────────────────────────────────────────────────────
+// ── Experiência (mesmos cargos do LinkedIn e do currículo) ───────────────────
 export const experience = [
   {
-    period: 'mar 2026 - atual',
-    role: 'Desenvolvedor Full-Stack',
+    period: 'mar 2026 – atual',
+    role: 'Software Engineer',
     company: 'Grupo Fênix',
     location: 'Remoto',
     current: true,
     bullets: [
-      'Construí e coloquei no ar uma plataforma interna full-stack (React + Fastify + Postgres) em servidor próprio, com Nginx, PM2 e HTTPS.',
-      'Desenvolvimento de funis de venda de alta conversão, da VSL às páginas de upsell e downsell.',
-      'Referência técnica de +500 afiliados em rastreamento, scripts e estrutura, com ferramenta própria de geração de links.',
-      'Infra web: domínios, DNS, SSL e Cloudflare, resolvendo incidentes de produção com autonomia.',
+      'Criei e opero uma plataforma de agentes de IA com revisão humana: tempo médio por demanda de 3h17 para 3 min.',
+      'Portal de links usado por 500+ afiliados e disparador de SMS para campanhas de 20 a 30 mil contatos.',
+      'Automações em n8n com webhooks e APIs de pagamento para o mercado norte-americano.',
+      'Funis de venda de alta conversão, da VSL às páginas de upsell e downsell.',
+      'Ciclo completo: React, Node.js/Fastify, PostgreSQL/Prisma e deploy com CI/CD em VPS Linux.',
+      'Infra web: domínios, DNS, SSL/HTTPS, Nginx e Cloudflare, resolvendo incidentes de produção com autonomia.',
     ],
   },
   {
-    period: 'out 2025 - mar 2026',
-    role: 'Desenvolvedor de Integrações (n8n & Node.js)',
+    period: 'out 2025 – mar 2026',
+    role: 'Integration Developer (n8n & JavaScript)',
     company: 'Onfly',
     location: 'Belo Horizonte, MG · Híbrido',
     bullets: [
-      'Criação, configuração e sustentação de fluxos n8n com JavaScript para manipulação avançada de dados entre a Onfly e ERPs (SAP, TOTVS, Senior, Sankhya, Omie).',
-      'Automação de conciliação financeira com cartões corporativos (Mastercard, Visa, Amex, Clara) e bancos (Itaú, Santander, Bradesco).',
-      'Integrações de mobilidade corporativa (Uber for Business e 99) para prestação de contas automática.',
-      'Resolução de incidentes N2/N3 via Jira, com troubleshooting de workflows, scripts e APIs em produção.',
+      'Criei e sustentei mais de 50 fluxos no n8n, com JavaScript para manipulação de dados, integrando a Onfly a ERPs como SAP, TOTVS, Senior (G5, Sapiens, HCM), Sankhya e Omie.',
+      'Integrações com cartões corporativos (Mastercard, Visa, Amex, Clara) e bancos (Itaú, Bradesco, Santander), automatizando a conciliação financeira.',
+      'Integração com plataformas de mobilidade (Uber for Business e 99) para prestação de contas automática de deslocamentos.',
+      'Incidentes N2/N3 em produção dentro do SLA, com troubleshooting de workflows, scripts, APIs e consultas SQL, via HubSpot e Jira.',
+      'Ponte entre Suporte e Produto: reporte de bugs, sugestões de melhoria e acompanhamento de deploys.',
     ],
   },
   {
-    period: 'fev 2024 - out 2025',
+    period: 'fev 2024 – out 2025',
     role: 'Analista de Sistemas',
     company: 'Sisloc Softwares',
     location: 'Belo Horizonte, MG · Híbrido',
     bullets: [
-      'Configuração completa do sistema Sisloc, da implantação à personalização por cliente.',
-      'Parametrização de documentos fiscais eletrônicos (NF-e, NFC-e, NFS-e, CT-e, MDF-e) e SPED.',
+      'Implantação e personalização do ERP por cliente, com notificações automáticas por e-mail e WhatsApp.',
       'Integrações bancárias (BB, Bradesco, Itaú, Inter, Sicoob, Sicredi, Santander) e automações.',
-      'Criação de layouts de documentos personalizados com Jasper Reports + HTML/CSS/JS e apoio em validações pós-migração de servidores.',
-      'Criei uma base de conhecimento interna do setor e ministrei treinamentos de Jasper Reports (produto Força de Vendas) para estagiários, juniores e o time de Implantação.',
+      'Documentos fiscais eletrônicos (NF-e, NFC-e, NFS-e, CT-e, MDF-e) e SPED.',
+      'Templates em HTML, CSS e JavaScript e mais de 100 propostas comerciais com Jasper Reports.',
+      'SQL para diagnóstico, correção e importação/exportação de dados, e validações pós-migração em servidores cloud.',
+      'Criei a base de conhecimento interna do setor e dei treinamentos de Jasper Reports para estagiários, juniores e o time de Implantação.',
     ],
   },
   {
-    period: 'mar 2023 - fev 2024',
+    period: 'mar 2023 – fev 2024',
     role: 'Estagiário',
     company: 'Sisloc Softwares',
     location: 'Belo Horizonte, MG · Híbrido',
     bullets: [
-      'Implantação e configuração de ERP para clientes de locação de equipamentos para construção civil.',
+      'Implantação e configuração do ERP para clientes de locação de equipamentos para construção civil.',
       'Parametrização de regras de negócio e integrações bancárias.',
       'Layouts de documentos fiscais e checklists em HTML (NF-e, NFS-e, MDF-e, contratos).',
       'Suporte técnico direto ao cliente.',
@@ -181,42 +222,17 @@ export const experience = [
   },
 ];
 
-// ── Sobre mim ────────────────────────────────────────────────────────────────
-export const about = {
-  photo: '/cayo2.jpg',
-  photoAlt: 'Foto de Cayo Durães',
-  paragraphs: [
-    'Sou formado em Engenharia de Software e minha trajetória foi do ERP ao full-stack. Comecei configurando sistemas e documentos fiscais, passei por integrações entre plataformas e hoje construo aplicações web inteiras, da tela ao servidor.',
-    'O que mais gosto de fazer é transformar um processo manual e repetitivo em software que roda sozinho. E não fico só no código: configuro o servidor, o Nginx, o DNS e o HTTPS pra manter a aplicação no ar e estável.',
-    'Acompanho de perto as ferramentas de IA que estão mudando a forma de programar (Claude, GPT, Claude Code e agentes) e já uso no meu dia a dia pra entregar mais rápido, com mais qualidade.',
-  ],
-  facts: [
-    { icon: 'grad', text: 'Formado em Engenharia de Software' },
-    { icon: 'pin', text: 'Belo Horizonte, Brasil' },
-    { icon: 'globe', text: 'Português nativo · inglês técnico' },
-    { icon: 'remote', text: 'Aberto a trabalho remoto' },
-  ],
+// ── Contato + formação ───────────────────────────────────────────────────────
+export const contact = {
+  eyebrow: 'Vamos conversar',
+  title: 'Tem um produto pra construir ou um processo pra automatizar?',
+  subtitle: 'Estou aberto a oportunidades como Software Engineer. Me chama que a gente conversa.',
 };
 
-// ── Stack ────────────────────────────────────────────────────────────────────
-export const stack = [
-  {
-    category: 'Front-end & produtos web',
-    items: ['React', 'Vite', 'Next.js', 'TypeScript', 'Tailwind'],
-  },
-  {
-    category: 'Back-end & dados',
-    items: ['Node.js', 'Fastify', 'Prisma', 'PostgreSQL', 'Supabase', 'REST APIs', 'JWT'],
-  },
-  {
-    category: 'Infra & automações',
-    items: ['Linux', 'Nginx', 'PM2', 'Cloudflare', 'DNS / SSL', 'Docker', 'n8n', 'Make'],
-  },
-];
-
-// ── Contato ──────────────────────────────────────────────────────────────────
-export const contact = {
-  title: 'Tem um produto pra construir ou um processo manual pra automatizar?',
-  subtitle: 'Me chama que a gente conversa sobre como transformar isso em software.',
-  cta: { label: 'Enviar mensagem' },
+export const education = {
+  items: [
+    { title: 'Bacharelado em Engenharia de Software', meta: 'UniCesumar · 2023 – 2026' },
+    { title: 'Tecnólogo em Análise e Desenvolvimento de Sistemas', meta: 'UniCesumar · 2022 – 2024' },
+  ],
+  languages: 'Português nativo · Espanhol básico a intermediário · Inglês básico',
 };
